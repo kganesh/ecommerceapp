@@ -20,7 +20,7 @@
     <properties>
         <java.version>25</java.version>
         <springdoc.version>3.1.1</springdoc.version>
-        <aws.sdk.version>2.57.9</aws.sdk.version>
+        <aws.sdk.version>2.59.11</aws.sdk.version>
     </properties>
 
     <dependencyManagement>
